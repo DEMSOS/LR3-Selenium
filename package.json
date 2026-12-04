@@ -1,0 +1,11 @@
+{
+  "name": "lr3-selenium",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "node --test lab3.test.js"
+  },
+  "devDependencies": {
+    "selenium-webdriver": "4.54.0"
+  }
+}
