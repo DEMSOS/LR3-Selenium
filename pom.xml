@@ -31,16 +31,13 @@
                 <artifactId>maven-compiler-plugin</artifactId>
                 <version>3.14.1</version>
                 <configuration>
-                    <testIncludes><testInclude>ПроверкиСайтов.java</testInclude></testIncludes>
+                    <testIncludes><testInclude>Lab3Test.java</testInclude></testIncludes>
                 </configuration>
             </plugin>
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-surefire-plugin</artifactId>
                 <version>3.5.4</version>
-                <configuration>
-                    <includes><include>**/ПроверкиСайтов.java</include></includes>
-                </configuration>
             </plugin>
         </plugins>
     </build>
